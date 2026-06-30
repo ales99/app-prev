@@ -1,0 +1,45 @@
+PREVENTIVI MASHA - PWA PRONTA PER GITHUB PAGES
+
+CONTENUTO CARTELLA
+- index.html
+- manifest.json
+- service-worker.js
+- icon-192.png
+- icon-512.png
+
+COME PUBBLICARLA SU GITHUB PAGES
+
+1. Vai su GitHub.
+2. Crea un nuovo repository chiamato, per esempio:
+   preventivi-masha
+
+3. Carica TUTTI i file presenti in questa cartella nella radice del repository.
+   Importante: index.html deve stare nella cartella principale, non dentro sottocartelle.
+
+4. Vai nel repository:
+   Settings → Pages
+
+5. In "Build and deployment":
+   Source: Deploy from a branch
+   Branch: main
+   Folder: /root
+
+6. Salva.
+
+7. Dopo qualche minuto GitHub ti darà un link simile:
+   https://TUO-NOME.github.io/preventivi-masha/
+
+INSTALLAZIONE SU ANDROID
+1. Apri il link con Chrome.
+2. Tocca menu ⋮.
+3. Tocca "Installa app" oppure "Aggiungi a schermata Home".
+
+INSTALLAZIONE SU IPHONE
+1. Apri il link con Safari.
+2. Tocca Condividi.
+3. Tocca "Aggiungi alla schermata Home".
+4. Tocca "Aggiungi".
+
+AGGIORNAMENTI FUTURI
+Quando verrà creata una nuova versione dell'app, sostituisci index.html nel repository.
+Se l'app installata non si aggiorna subito, chiudila e riaprila oppure reinstallala.
